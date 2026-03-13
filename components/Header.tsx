@@ -34,7 +34,7 @@ function Header() {
       },
       {
         label: "Sports",
-        active: pathname === "/sports" || pathname === "/news/",
+        active: pathname === "/sports" || pathname === "/sports/",
         href: "/sports/",
       },
       {
