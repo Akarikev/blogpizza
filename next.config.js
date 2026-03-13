@@ -1,7 +1,20 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
-    domains: ["c.ndtvimg.com", "ichef.bbci.co.uk", "www.ft.com"],
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "c.ndtvimg.com",
+      },
+      {
+        protocol: "https",
+        hostname: "ichef.bbci.co.uk",
+      },
+      {
+        protocol: "https",
+        hostname: "www.ft.com",
+      },
+    ],
   },
 };
 

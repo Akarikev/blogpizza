@@ -1,12 +1,12 @@
 import NewsPage from "@/components/NewsPage";
-import React from "react";
+import ErrorUI from "@/components/ErrorUI";
+import { fetchArticles } from "@/lib/newsApi";
 
-function page() {
-  return (
-    <div>
-      <NewsPage />
-    </div>
-  );
+export default async function Page() {
+  try {
+    const articles = await fetchArticles("general");
+    return <NewsPage articles={articles} />;
+  } catch {
+    return <ErrorUI />;
+  }
 }
-
-export default page;
